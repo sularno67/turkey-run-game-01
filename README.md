@@ -27,17 +27,17 @@ with WebAudio.
 ## The game
 
 - **Three stages that get harder:** the farmyard, the barn, then the
-kitchen, where the oven itself is an obstacle and the knives fall faster.
+- kitchen, where the oven itself is an obstacle and the knives fall faster.
 - **The farmer chases, searches and corners:** every stumble lets him
-close in; a clean run pushes him back. Hide in a haystack and he paces
-around searching while you slip away. If he reaches you, it's CAUGHT.
+- close in; a clean run pushes him back. Hide in a haystack and he paces
+- around searching while you slip away. If he reaches you, it's CAUGHT.
 - **Dangers:** fences, hay bales, falling carving knives (mind the red X
-marking where they land) and the glowing kitchen oven.
+- marking where they land) and the glowing kitchen oven.
 - **Score:** distance, corn (+25 each), stage bonuses (+250), and +500
-for escaping. Three lives (hearts).
+- for escaping. Three lives (hearts).
 - **Screens:** title screen, in-play HUD (score / distance / lives /
-stage / farmer proximity / progress bar to freedom), and caught or
-escaped end screens with restart.
+- stage / farmer proximity / progress bar to freedom), and caught or
+- escaped end screens with restart.
 
 ## Structure
 
